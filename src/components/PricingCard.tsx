@@ -45,22 +45,23 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
           {plan.description}
         </p>
 
-        <span className="mt-4 inline-flex items-center justify-center rounded-full bg-accent py-2 text-sm font-semibold text-white transition-all group-hover:bg-accent-dim">
-          BOOK NOW
-        </span>
-
-        <div className="mt-3 flex items-center justify-between text-sm text-muted">
-          <div className="flex items-center gap-1">
+        <div className="mt-4 flex items-center justify-between gap-3">
+          <span className="inline-flex items-center justify-center rounded-full bg-accent px-5 py-2 text-sm font-semibold text-white transition-all group-hover:bg-accent-dim">
+            BOOK NOW
+          </span>
+          <div className="flex items-center gap-1 text-sm">
             <Star size={13} className="fill-yellow-400 text-yellow-400" />
             <span className="font-semibold text-foreground">
               {plan.rating.toFixed(1)}
             </span>
-            <span>({plan.reviews})</span>
+            <span className="text-muted">({plan.reviews})</span>
           </div>
-          <span>{plan.duration}</span>
         </div>
-        <div className="mt-1 text-right text-base font-semibold text-foreground">
-          {plan.price}
+        <div className="mt-3 flex items-center justify-between text-sm text-muted">
+          <span>{plan.duration}</span>
+          <span className="text-base font-semibold text-foreground">
+            {plan.price}
+          </span>
         </div>
       </div>
     </div>

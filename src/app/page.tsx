@@ -93,7 +93,7 @@ export default function Home() {
           </p>
         </Reveal>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2">
           {pricingPlans.map((plan, i) => (
             <Reveal key={plan.slug} delay={i * 0.08}>
               <PricingCard plan={plan} />
