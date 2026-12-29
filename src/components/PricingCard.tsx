@@ -1,7 +1,12 @@
+"use client";
+
 import { Star } from "lucide-react";
-import type { PricingPlan } from "@/lib/data";
+import { tidyCalPath, type PricingPlan } from "@/lib/data";
+import { useBooking } from "@/components/BookingModalProvider";
 
 export default function PricingCard({ plan }: { plan: PricingPlan }) {
+  const openBooking = useBooking();
+
   return (
     <div className="group relative flex flex-col overflow-hidden rounded-2xl bg-surface ring-1 ring-white/5 transition-all duration-300 hover:-translate-y-2 hover:ring-accent/40 hover:shadow-2xl hover:shadow-accent/10">
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-2">
@@ -21,14 +26,19 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
         <p className="mt-2 flex-1 text-sm text-muted">{plan.description}</p>
 
         <div className="mt-5 flex items-center justify-between">
-          <a
-            href={plan.bookingUrl}
-            target="_blank"
-            rel="noreferrer"
+          <button
+            type="button"
+            onClick={() =>
+              openBooking({
+                title: plan.title,
+                path: tidyCalPath(plan.bookingUrl),
+                bookingUrl: plan.bookingUrl,
+              })
+            }
             className="inline-flex items-center justify-center rounded-full bg-accent px-5 py-2 text-sm font-semibold text-white transition-all hover:bg-accent-dim hover:scale-105 active:scale-95"
           >
             BOOK NOW
-          </a>
+          </button>
           <div className="flex items-center gap-1 text-sm">
             <Star size={14} className="fill-yellow-400 text-yellow-400" />
             <span className="font-semibold">{plan.rating.toFixed(1)}</span>

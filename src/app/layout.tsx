@@ -3,6 +3,7 @@ import { Sora, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import BookingModalProvider from "@/components/BookingModalProvider";
 
 const sora = Sora({
   variable: "--font-sora",
@@ -29,9 +30,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${sora.variable} ${dmSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Footer />
+        <BookingModalProvider>
+          <Header />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </BookingModalProvider>
       </body>
     </html>
   );

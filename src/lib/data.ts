@@ -38,6 +38,11 @@ export type PricingPlan = {
   image: string;
 };
 
+/** TidyCal's embeddable widget wants "username/slug", not the full URL. */
+export function tidyCalPath(bookingUrl: string) {
+  return bookingUrl.replace(/^https?:\/\/tidycal\.com\//, "");
+}
+
 export const pricingPlans: PricingPlan[] = [
   {
     slug: "car-control",
