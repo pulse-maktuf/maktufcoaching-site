@@ -26,8 +26,12 @@ export default function CoachingPage() {
         <div className="relative mt-16 grid gap-10 md:grid-cols-3">
           <div className="absolute left-0 right-0 top-6 hidden h-px bg-white/10 md:block" />
           {coachingSteps.map((step, i) => (
-            <Reveal key={step.number} delay={i * 0.1} className="relative">
-              <span className="font-heading relative z-10 grid h-12 w-12 place-items-center rounded-full bg-accent text-lg font-bold text-white">
+            <Reveal
+              key={step.number}
+              delay={i * 0.1}
+              className="group/step relative cursor-default transition-transform duration-300 ease-out hover:-translate-y-1"
+            >
+              <span className="font-heading relative z-10 grid h-12 w-12 place-items-center rounded-full bg-accent text-lg font-bold text-white transition-transform duration-300 group-hover/step:scale-110">
                 {step.number}
               </span>
               <h3 className="font-heading mt-5 text-xl font-semibold">

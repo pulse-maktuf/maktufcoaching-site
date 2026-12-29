@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
+import MouseGlow from "@/components/MouseGlow";
 import { DiscordIcon } from "@/components/BrandIcons";
 import { siteConfig } from "@/lib/data";
 
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
+    <MouseGlow intensity={0.08} maskStart={60} maskEnd={100}>
     <section className="mx-auto flex min-h-[70vh] max-w-3xl flex-col items-center justify-center px-6 py-20 text-center">
       <Reveal>
         <div className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-surface text-accent ring-1 ring-white/5">
@@ -19,8 +21,9 @@ export default function ContactPage() {
           CONNECT WITH MAKTUF
         </p>
         <h1 className="font-heading mt-3 text-4xl font-bold sm:text-5xl">
-          Send me a direct message on{" "}
-          <span className="text-discord">DISCORD</span>
+          Send me a direct
+          <br />
+          message on <span className="text-discord">DISCORD</span>
         </h1>
         <p className="mx-auto mt-6 max-w-xl text-muted">
           For any custom coaching inquiries, community discussions,
@@ -61,5 +64,6 @@ export default function ContactPage() {
         </div>
       </Reveal>
     </section>
+    </MouseGlow>
   );
 }
