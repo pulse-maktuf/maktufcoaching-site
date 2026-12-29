@@ -21,6 +21,16 @@ export const metadata: Metadata = {
   title: "MaktufCoaching | Elite Rocket League Coaching",
   description:
     "Systematic mechanical mastery and 1-on-1 Rocket League coaching with Coach Maktuf, pro freestyler for Pulse Clan with 10,000+ hours in RL.",
+  openGraph: {
+    title: "MaktufCoaching | Elite Rocket League Coaching",
+    description:
+      "Systematic mechanical mastery and 1-on-1 Rocket League coaching with Coach Maktuf.",
+    images: ["/images/og-image.webp"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/og-image.webp"],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

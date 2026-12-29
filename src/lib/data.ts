@@ -55,7 +55,7 @@ export const pricingPlans: PricingPlan[] = [
     description:
       "You will learn how to improve your aerial and ball control the correct way 😉",
     bookingUrl: "https://tidycal.com/maktuuf/improve-your-car-control",
-    image: "/images/plan-aerial.svg",
+    image: "/images/plan-aerial.webp",
   },
   {
     slug: "freestyle-masterclass",
@@ -67,7 +67,7 @@ export const pricingPlans: PricingPlan[] = [
     reviews: "20+",
     description: "4 sessions. A lot of homework and work to do.",
     bookingUrl: "https://tidycal.com/maktuuf/freestylemasterclass",
-    image: "/images/plan-masterclass.svg",
+    image: "/images/plan-masterclass.webp",
   },
   {
     slug: "become-a-freestyler",
@@ -79,7 +79,7 @@ export const pricingPlans: PricingPlan[] = [
     reviews: "100+",
     description: "This is a very quick and simple lesson as the name suggests.",
     bookingUrl: "https://tidycal.com/maktuuf/learn-a-mechanic",
-    image: "/images/plan-mechanic.svg",
+    image: "/images/plan-mechanic.webp",
   },
   {
     slug: "learn-a-mechanic",
@@ -92,7 +92,7 @@ export const pricingPlans: PricingPlan[] = [
     description:
       "Give you full insights of what you need to learn to become a better player mechanically.",
     bookingUrl: "https://tidycal.com/maktuuf/become-a-freestyler",
-    image: "/images/plan-freestyler.svg",
+    image: "/images/plan-freestyler.webp",
   },
 ];
 
@@ -234,22 +234,28 @@ export const coachingSteps = [
   },
 ];
 
+// Wrap a word/phrase in **double asterisks** to render it bold (see <Bold /> in about page).
 export const about = {
   eyebrow: "Pro Freestyler for Pulse Clan",
   heading: "Who is Coach Maktuf?",
+  heroImage: "/images/about-hero-bg.webp",
   bioParagraphs: [
-    "I have 1,000+ hours in RL freestyle coaching experience and 10,000+ hours in the game. I'm a professional freestyler for the Pulse Clan. You may or may not have seen me play before. I have played in a couple of very big solo freestyle tournaments, I have a YouTube channel and I occasionally make appearances in other YouTuber videos.",
-    "But, that is not important. I am here to teach you as much as I possibly can about the world of Rocket League mechanics and how to improve in it. It takes a lot of time and patience to become a great player, but it is also true that with good and smart training the amount of practice you need to master all mechanics shrinks immensely.",
+    "I have **1,000+ hours in RL freestyle coaching** experience and **10,000+ hours in the game**. I'm a **professional freestyler for the Pulse Clan**. You may or may not have seen me play before. I have played in a couple of very big solo freestyle tournaments, I have a YouTube channel and I occasionally make appearances in other YouTuber videos.",
+    "But, that is not important, **I am here to teach you as much as I possibly can** about the world of Rocket League mechanics and how to improve in it. It takes a lot of time and patience to become a great player, but it is also true that with good and smart training the amount of practice you need to master all mechanics shrinks immensely.",
   ],
   journeyEyebrow: "The Journey",
   journeyHeading: "Precision Built on Experience",
   journeyBody:
     "Just take a look at what people have to say in the comments. Now imagine what personalized 1-on-1 coaching might do to your mechanics.",
+  journeyVideoId: "j7VAMx2dHZk",
   beliefHeading: "My Core Belief",
-  beliefs: [
-    "Mastery isn't the absence of mistakes; it's comfort in navigating them.",
-    "Mastery requires simplicity, so anyone can achieve it.",
+  beliefHeadlines: [
+    "Mastery isn't the **absence** of mistakes; it's **comfort** in navigating them.",
+    "Mastery requires **simplicity**, so **anyone** can achieve it.",
+  ],
+  beliefNotes: [
     "Control comes from preparation, not reaction.",
+    "Control isn't the absence of mistakes; it's being comfortable navigating them.",
     "Simplicity reduces the number of decisions you need to make.",
     "Rehearsed responses turn uncertainty into automatic execution.",
     "The goal isn't to prepare for everything, but for what matters most.",
@@ -261,23 +267,53 @@ export const about = {
 
 export const faqs = [
   {
-    question: "Do I need to be a certain rank to get coached?",
+    question: "What can we work on?",
     answer:
-      "No — coaching is tailored to wherever you're at. We'll spend the first few minutes figuring out your exact weaknesses, whatever your rank.",
+      "We can work on mechanics, car control, consistency, freestyle, replay analysis, or anything specific you want to improve. Each session is adapted to your current skill level and goals.",
   },
   {
-    question: "What do I need for a session?",
+    question: "Do I need to be a high-ranked player?",
     answer:
-      "Rocket League running on PC, a working mic, and a way to share your screen on Discord. Replays or clips of recent games help but aren't required.",
+      "Absolutely NOT. Coaching can be useful at any level. Whether you're learning the fundamentals or trying to improve advanced mechanics, we'll focus on what will help you progress. I've worked with players ranging from 8 to 50 years old.",
   },
   {
-    question: "How do I book or reschedule?",
+    question: "What happens during a coaching session?",
     answer:
-      "Pick a package above and book through the calendar — you'll get a confirmation with reschedule/cancel options there automatically.",
+      "We go into a Discord call. We'll first identify what you're struggling with and what you want to improve. From there, we'll break down the mechanics or concepts involved and work through personalized exercises and training methods together.",
   },
   {
-    question: "What happens after the session ends?",
+    question: "Do I need to prepare anything before the session?",
     answer:
-      "You get a custom practice routine and ongoing feedback through Discord as you work on it, not just a one-off call.",
+      "Not necessarily. Just have Rocket League and Discord ready. If there's something specific you want to work on, it helps to let me know beforehand so we can make the most of the session.",
+  },
+  {
+    question: "Do I need Discord?",
+    answer:
+      "Yes. Discord is used for communication during the coaching session. You'll provide your Discord username when booking.",
+  },
+  {
+    question: "Can I get replay analysis?",
+    answer:
+      "Yes. Replay analysis can be part of a session when it's relevant to your goals. We can use your replays to identify specific problems with your mechanics, movement, mechanical decision-making, or consistency.",
+  },
+  {
+    question: "Do you teach freestyle mechanics?",
+    answer:
+      "Absolutely. Freestyle mechanics are one of my main areas of expertise, including aerial control, air roll, car control, and advanced mechanics.",
+  },
+  {
+    question: "How do I book a session?",
+    answer:
+      "Choose the coaching option you'd like, select an available time, enter your Discord information, and complete the payment. You'll receive your booking details once the session is confirmed.",
+  },
+  {
+    question: "Can I reschedule my session?",
+    answer:
+      "Yes. If something comes up, you can reschedule your session through the booking system or just by letting me know directly. Please do so as early as possible.",
+  },
+  {
+    question: "What if I need to cancel?",
+    answer:
+      "You can cancel your booking according to the cancellation policy shown when booking. If you know you can't make it, please cancel as early as possible.",
   },
 ];

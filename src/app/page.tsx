@@ -26,12 +26,12 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 sm:py-24 lg:grid-cols-2">
           <Reveal>
             <div className="relative mx-auto aspect-square w-full max-w-sm">
-              <div className="absolute inset-0 rounded-full bg-accent/25 blur-3xl animate-pulse" />
+              <div className="absolute inset-0 rounded-full bg-accent/20 blur-3xl animate-pulse" />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/hero-emblem-source.png"
+                src="/images/hero-emblem.webp"
                 alt="Pulse Clan emblem"
-                className="relative h-full w-full object-contain p-8 invert drop-shadow-[0_0_35px_rgba(242,59,59,0.55)]"
+                className="relative h-full w-full rounded-3xl object-cover shadow-2xl shadow-accent/20"
               />
             </div>
           </Reveal>
@@ -93,7 +93,7 @@ export default function Home() {
           </p>
         </Reveal>
 
-        <div className="mt-12 grid gap-6 sm:grid-cols-2">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {pricingPlans.map((plan, i) => (
             <Reveal key={plan.slug} delay={i * 0.08}>
               <PricingCard plan={plan} />
