@@ -90,7 +90,7 @@ export const pricingPlans: PricingPlan[] = [
     rating: 5.0,
     reviews: "180+",
     description:
-      "Give you full insights of what you need to learn to become a better player mechanically.",
+      "Give you full insights on what you need to become a better player mechanically.",
     bookingUrl: "https://tidycal.com/maktuuf/become-a-freestyler",
     image: "/images/plan-freestyler.webp",
   },
