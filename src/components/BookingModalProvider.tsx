@@ -82,7 +82,7 @@ export default function BookingModalProvider({
           }}
           transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
           onClick={(e) => e.stopPropagation()}
-          className="relative flex max-h-[85vh] w-full max-w-2xl flex-col overflow-hidden rounded-2xl bg-surface ring-1 ring-white/10"
+          className="relative flex max-h-[90vh] w-full max-w-2xl flex-col overflow-hidden rounded-2xl bg-surface ring-1 ring-white/10 sm:max-h-[85vh] lg:max-w-4xl"
         >
           <div className="flex items-center justify-between border-b border-white/5 px-5 py-4">
             <h3 className="font-heading font-semibold">{active?.title}</h3>
