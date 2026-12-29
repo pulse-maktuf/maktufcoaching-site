@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import PricingCard from "@/components/PricingCard";
-import { coachingSteps, pricingPlans } from "@/lib/data";
+import { coachingSteps } from "@/lib/data";
+import { getPricingPlans } from "@/lib/tidycal-sync";
 
 export const metadata: Metadata = {
   title: "Coaching | MaktufCoaching",
@@ -10,7 +11,9 @@ export const metadata: Metadata = {
     "Fully systematized Rocket League coaching for all ranks — gameplay analysis, instant feedback, and a personalized training plan.",
 };
 
-export default function CoachingPage() {
+export default async function CoachingPage() {
+  const pricingPlans = await getPricingPlans();
+
   return (
     <>
       <section className="mx-auto max-w-5xl px-6 py-16 sm:py-24">

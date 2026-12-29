@@ -25,7 +25,61 @@ export const navLinks = [
   { label: "About Coach Maktuf", href: "/about-coach-maktuf" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
+  { label: "Plugin", href: "/plugin" },
 ];
+
+/**
+ * DRAFT — local testing only (see .gitignore note on /public/downloads).
+ * Content for the free BakkesMod plugins mini landing page at /plugin.
+ */
+export const pluginPromo = {
+  eyebrow: "FREE FOR PC",
+  heading: "Free Training Plugins",
+  emoji: "🚗🔥",
+  description:
+    "Freeze and rewind any Freeplay moment, rebuild it, and save it as a shot — plus a clean controller/KBM input overlay. Free, for PC, via BakkesMod.",
+  features: [
+    {
+      title: "Freeplay Checkpoint",
+      description:
+        "Freeze any moment in Freeplay, rewind it, tweak the setup, and save it as a reusable shot you can drill again and again.",
+    },
+    {
+      title: "Controller/KBM Input Overlay",
+      description:
+        "A clean on-screen overlay of your inputs — works whether you play on controller or keyboard and mouse.",
+    },
+  ],
+  steps: [
+    {
+      number: "1",
+      title: "Get BakkesMod",
+      description:
+        "Install BakkesMod if you don't have it yet, and start Rocket League once with it open.",
+    },
+    {
+      number: "2",
+      title: "Run the installer",
+      description: "Close Rocket League, run the installer, and click Install.",
+    },
+    {
+      number: "3",
+      title: "Open the plugin menu",
+      description:
+        "Open BakkesMod, start the game, head into Freeplay, and press F2 for the plugin menu.",
+    },
+  ],
+  downloadUrl: "/downloads/maktuf-plugins-setup.exe",
+  bakkesmodUrl: "https://www.bakkesmod.com",
+  fileNote: "PC only · Requires BakkesMod · ~2.8MB",
+  partOfCoaching: {
+    eyebrow: "PART OF COACHING",
+    heading: "I Use This With My Students, Too",
+    body: "This isn't just something I use for my own training and YouTube videos — I use these same plugins with virtually every student I coach. When you book a session, you also unlock the full potential of this plugin with my guidance, knowledge, and the shot lists I'd have at your disposal.",
+    ctaLabel: "Book a Coaching Session",
+    ctaHref: "/coaching#coaching-sessions",
+  },
+};
 
 export type PricingPlan = {
   slug: string;
@@ -38,6 +92,12 @@ export type PricingPlan = {
   description: string;
   bookingUrl: string;
   image: string;
+  /**
+   * Set to false for a plan that's really several TidyCal sessions bundled
+   * together (like the Masterclass) — live sync would otherwise overwrite
+   * "4 sessions" with a single session's length. Price still syncs either way.
+   */
+  syncDuration?: boolean;
 };
 
 /** TidyCal's embeddable widget wants "username/slug", not the full URL. */
@@ -70,6 +130,7 @@ export const pricingPlans: PricingPlan[] = [
     description: "4 sessions. A lot of homework and work to do.",
     bookingUrl: "https://tidycal.com/maktuuf/freestylemasterclass",
     image: "/images/plan-masterclass.webp",
+    syncDuration: false,
   },
   {
     slug: "become-a-freestyler",

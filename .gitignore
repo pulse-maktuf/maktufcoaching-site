@@ -36,6 +36,11 @@ yarn-error.log*
 # vercel
 .vercel
 
+# Plugin installer: local-only draft for the new promo popup. Not hosted/pushed
+# yet pending a decision on where the real download should live (see the
+# "Plugin files modification" conversation) — remove this line once that's settled.
+/public/downloads/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

@@ -4,13 +4,18 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Gamepad2, Menu, X } from "lucide-react";
 import { navLinks, siteConfig } from "@/lib/data";
 
 export default function Header() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  // Session-only (no localStorage/cookies, per request): once they've seen
+  // the plugin — via the button or just the nav link — stop pulsing for the
+  // rest of this visit. A refresh resets it, which is fine.
+  const [pluginSeen, setPluginSeen] = useState(false);
+  const [showNudge, setShowNudge] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -18,6 +23,28 @@ export default function Header() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    if (pathname === "/plugin") {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setPluginSeen(true);
+    }
+  }, [pathname]);
+
+  const handlePluginClick = () => setPluginSeen(true);
+
+  // A one-time, subtle "it's here" callout shortly after arriving, so
+  // people who come straight in looking for the plugin spot it fast.
+  useEffect(() => {
+    const showTimer = setTimeout(() => setShowNudge(true), 900);
+    return () => clearTimeout(showTimer);
+  }, []);
+
+  useEffect(() => {
+    if (!showNudge) return;
+    const hideTimer = setTimeout(() => setShowNudge(false), 5000);
+    return () => clearTimeout(hideTimer);
+  }, [showNudge]);
 
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -64,12 +91,33 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <Link
-            href="/#coaching-sessions"
-            className="hidden sm:inline-flex items-center rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-white transition-transform duration-200 hover:scale-105 hover:bg-accent-dim active:scale-95"
-          >
-            Book a Session
-          </Link>
+          <div className="relative hidden sm:block">
+            <Link
+              href="/plugin"
+              onClick={handlePluginClick}
+              className={`inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-background transition-transform duration-200 hover:scale-105 active:scale-95 ${
+                pluginSeen ? "" : "pulse-ring"
+              }`}
+            >
+              <Gamepad2 size={15} />
+              Download Maktuf&apos;s Plugin
+            </Link>
+
+            <AnimatePresence>
+              {showNudge && !pluginSeen && (
+                <motion.div
+                  initial={{ opacity: 0, y: -6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -6 }}
+                  transition={{ duration: 0.25, ease: "easeOut" }}
+                  className="absolute right-3 top-full z-50 mt-3 w-52 rounded-xl bg-surface px-3.5 py-2.5 text-xs font-medium leading-snug text-foreground shadow-xl ring-1 ring-white/10"
+                >
+                  <span className="absolute -top-1.5 right-6 h-3 w-3 rotate-45 rounded-[2px] bg-surface ring-1 ring-white/10" />
+                  Looking for the plugin? You just found it.
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
           <button
             aria-label="Toggle menu"
             onClick={() => setMenuOpen((v) => !v)}

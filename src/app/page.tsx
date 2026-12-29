@@ -14,12 +14,15 @@ import MouseGlow from "@/components/MouseGlow";
 import PricingCard from "@/components/PricingCard";
 import StatCounter from "@/components/StatCounter";
 import TestimonialCarousel from "@/components/TestimonialCarousel";
-import { pillars, pricingPlans, processSteps, stats } from "@/lib/data";
+import { pillars, processSteps, stats } from "@/lib/data";
+import { getPricingPlans } from "@/lib/tidycal-sync";
 
 const statIcons = { activity: Activity, users: Users, award: Award };
 const pillarIcons = { target: Target, zap: Zap, aperture: Aperture, film: Film };
 
-export default function Home() {
+export default async function Home() {
+  const pricingPlans = await getPricingPlans();
+
   return (
     <>
       {/* Hero + Pricing share a mouse-following glow that fades out partway down */}
