@@ -9,6 +9,8 @@ export const siteConfig = {
   footerTagline: "DELIBERATE MECHANICAL PRACTICE",
   copyright: "© 2026 Maktuf — Pulse Clan pro freestyler with 10,000+ hours in RL.",
   discordUrl: "https://discord.gg/tvHZNXefdY",
+  /** Direct link to Maktuf's personal Discord profile, for "Send Me a Direct Message". */
+  discordProfileUrl: "https://discord.com/users/472515512786616320",
   socials: {
     discord: "https://discord.gg/tvHZNXefdY",
     youtube: "https://www.youtube.com/@Maktuf",

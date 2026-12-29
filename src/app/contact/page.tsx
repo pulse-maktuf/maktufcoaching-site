@@ -43,7 +43,7 @@ export default function ContactPage() {
 
         <div className="mt-10 flex flex-col items-center gap-4">
           <a
-            href={siteConfig.discordUrl}
+            href={siteConfig.discordProfileUrl}
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2.5 rounded-full bg-discord px-10 py-5 text-base font-semibold text-white transition-transform duration-200 hover:scale-105 hover:bg-discord-dark active:scale-95"
