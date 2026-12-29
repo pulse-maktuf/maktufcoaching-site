@@ -45,20 +45,24 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
           {plan.description}
         </p>
 
-        <div className="mt-4 flex items-center justify-between gap-3">
-          <span className="inline-flex items-center justify-center rounded-full bg-accent px-6 py-2.5 text-lg font-semibold text-white transition-all group-hover:bg-accent-dim">
+        {/* Full size by default (mobile single-column and lg+ two-column both
+            have room). Only the cramped sm–lg range, where the grid has gone
+            to 2 narrow columns but there isn't much width yet, shrinks down. */}
+        <div className="mt-4 flex items-center justify-between gap-3 sm:max-lg:gap-2">
+          <span className="inline-flex shrink-0 items-center justify-center rounded-full bg-accent px-6 py-2.5 text-lg font-semibold whitespace-nowrap text-white transition-all group-hover:bg-accent-dim sm:max-lg:px-4 sm:max-lg:py-2 sm:max-lg:text-sm">
             BOOK NOW
           </span>
-          <div className="flex items-center gap-1.5 text-base">
-            <Star size={16} className="fill-yellow-400 text-yellow-400" />
+          <div className="flex items-center gap-1.5 text-base sm:max-lg:gap-1 sm:max-lg:text-xs">
+            <Star size={16} className="fill-yellow-400 text-yellow-400 sm:max-lg:hidden" />
+            <Star size={13} className="hidden fill-yellow-400 text-yellow-400 sm:max-lg:block" />
             <span className="font-semibold text-foreground">
               {plan.rating.toFixed(1)}
             </span>
             <span className="text-muted">({plan.reviews})</span>
           </div>
           <div className="text-right">
-            <div className="text-sm text-muted">{plan.duration}</div>
-            <div className="text-xl font-semibold text-foreground">
+            <div className="text-sm text-muted sm:max-lg:text-xs">{plan.duration}</div>
+            <div className="text-xl font-semibold whitespace-nowrap text-foreground max-[400px]:text-base sm:max-lg:text-base">
               {plan.price}
             </div>
           </div>

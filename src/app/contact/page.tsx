@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <MouseGlow intensity={0.08} maskStart={60} maskEnd={100}>
+    <MouseGlow intensity={0.06} maskStart={60} maskEnd={100}>
     <section className="mx-auto flex min-h-[70vh] max-w-3xl flex-col items-center justify-center px-6 py-20 text-center">
       <Reveal>
         <div className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-surface text-accent ring-1 ring-white/5">
