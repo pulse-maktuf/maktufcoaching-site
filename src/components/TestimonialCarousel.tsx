@@ -64,7 +64,7 @@ export default function TestimonialCarousel() {
           {testimonials.map((t) => (
             <div
               key={t.author}
-              className="min-w-0 shrink-0 grow-0 basis-full px-3 sm:basis-1/2 lg:basis-1/3"
+              className="min-w-0 shrink-0 grow-0 basis-[85%] px-3 sm:basis-1/2"
             >
               <div className="flex h-full flex-col rounded-2xl bg-surface p-6 ring-1 ring-white/5">
                 <div className="flex gap-0.5 text-yellow-400">

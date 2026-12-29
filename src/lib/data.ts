@@ -163,6 +163,54 @@ export const testimonials = [
     quote:
       "Maktuf is a legit genius in the way he can break down complex mechanics and movements into efficient, simple training exercises. Hands down best person to learn or better understand mechs at the most technical level. Also it doesn't hurt that Maktuf is cool af + super responsive.",
   },
+  {
+    author: "gato",
+    rating: 5,
+    quote:
+      "Amazing interactions and insights were given and an absolute deep dive into aerial control and mechanics were delivered in a nice and understanding way. Truly an outstanding coach and a great opportunity to learn some basic and high level principles from this game. I highly recommend!",
+  },
+  {
+    author: "spaghetti",
+    rating: 5,
+    quote:
+      "He absolutely went above and beyond, I felt like all he wanted was for me to learn and improve. Showed a genuine interest and explained everything very well, I hope to be coached by him again in the future.",
+  },
+  {
+    author: "Antoinecorndawg1",
+    rating: 5,
+    quote:
+      "This was an amazing session. Helped me to truly figure out why I felt I was plateauing in the game. After just the simple (but difficult) trainings he left me with, I've climbed almost 2 full ranks from just the improved car control alone. This is over the course of 2 days. I can't wait to see what happens to my play in a few months. I can't recommend this training enough, and I will be coming back for a second round to see where I can make even more progress towards becoming a freestyler. Thanks, Maktuf!",
+  },
+  {
+    author: "Narrow",
+    rating: 5,
+    quote:
+      "Amazing coach, made me realize some mistakes and helped me improve them. Extremely chill as well.",
+  },
+  {
+    author: "Pulse wanna be 🤞",
+    rating: 5,
+    quote:
+      "Very good coach, guided me step by step and told me best things to learn. If you looking to get better at mechanics, he's the guy. 100% recommend.",
+  },
+  {
+    author: "AirNinja",
+    rating: 5,
+    quote:
+      "Very great training sessions, learnt a lot about freestyling especially with using precise amounts of airoll to get my car flat when doing maktufs and jakzes. My ceiling plays and freestyling has improved miles since.",
+  },
+  {
+    author: "lyeio",
+    rating: 5,
+    quote:
+      "Awesome guy, great demonstration and explanation of different mechanics and ways to think about movement in the game. I've played since 2016, and never thought about the inputs of this game the way he explained them. Will be booking more sessions, and would definitely recommend for anyone looking to understand the game at a higher level.",
+  },
+  {
+    author: "zakaria ziad",
+    rating: 5,
+    quote:
+      "Amazing freestyle with so much experience and knowledge. A great personality and very nice to deal with!",
+  },
 ];
 
 export const coachingSteps = [
