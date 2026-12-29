@@ -26,15 +26,18 @@ export default function Home() {
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(242,59,59,0.12),_transparent_60%)]" />
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 sm:py-24 lg:grid-cols-2">
           <Reveal>
-            <div className="relative mx-auto aspect-square w-full max-w-sm">
-              <div className="absolute inset-0 rounded-full bg-accent/20 blur-3xl animate-pulse" />
+            <Link
+              href="/about-coach-maktuf"
+              className="group/emblem relative mx-auto block aspect-square w-full max-w-sm cursor-default"
+            >
+              <div className="absolute inset-0 rounded-full bg-accent/20 blur-3xl transition-all duration-500 animate-pulse group-hover/emblem:bg-accent/30 group-hover/emblem:blur-[60px]" />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/hero-emblem.webp"
                 alt="Pulse Clan emblem"
-                className="relative h-full w-full rounded-3xl object-cover shadow-2xl shadow-accent/20"
+                className="relative h-full w-full rounded-3xl object-cover shadow-2xl shadow-accent/20 transition-transform duration-500 group-hover/emblem:scale-[1.03]"
               />
-            </div>
+            </Link>
           </Reveal>
 
           <div>

@@ -35,7 +35,7 @@ export default function Header() {
       <p className="bg-white py-1.5 text-center text-[11px] font-semibold tracking-[0.2em] text-background">
         {siteConfig.eyebrow}
       </p>
-      <div className="mx-auto max-w-6xl px-6 flex items-center justify-between h-16">
+      <div className="mx-auto max-w-6xl px-6 flex items-center justify-between h-24">
         <Link href="/" className="flex items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/logo-wordmark.webp" alt="Coach Maktuf" className="h-11 w-auto" />
