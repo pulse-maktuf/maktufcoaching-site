@@ -11,9 +11,9 @@ export const siteConfig = {
   discordUrl: "https://discord.gg/tvHZNXefdY",
   socials: {
     discord: "https://discord.gg/tvHZNXefdY",
-    youtube: "https://youtube.com",
-    x: "https://x.com",
-    instagram: "https://instagram.com",
+    youtube: "https://www.youtube.com/@Maktuf",
+    x: "https://x.com/Pulse_Maktuf",
+    instagram: "https://www.instagram.com/maktuf5",
   },
 };
 
