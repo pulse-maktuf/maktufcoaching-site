@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
+import MouseGlow from "@/components/MouseGlow";
 import FaqAccordion from "@/components/FaqAccordion";
 import { siteConfig } from "@/lib/data";
 
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 export default function FaqPage() {
   return (
     <>
+      <MouseGlow intensity={0.05} maskStart={55} maskEnd={95}>
       <section className="mx-auto max-w-3xl px-6 py-16 text-center sm:py-24">
         <Reveal>
           <p className="text-sm font-semibold tracking-[0.2em] text-accent">
@@ -27,6 +29,7 @@ export default function FaqPage() {
           <FaqAccordion />
         </Reveal>
       </section>
+      </MouseGlow>
 
       <section className="border-t border-white/5 bg-surface/40 py-20 text-center">
         <div className="mx-auto max-w-xl px-6">
