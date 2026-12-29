@@ -38,30 +38,32 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
       </div>
 
       <div className="flex flex-1 flex-col p-4">
-        <h3 className="font-heading text-sm font-semibold leading-snug">
+        <h3 className="font-heading text-base font-semibold leading-snug">
           {plan.title} {plan.emoji}
         </h3>
-        <p className="mt-1 line-clamp-2 flex-1 text-xs text-muted">
+        <p className="mt-1 line-clamp-2 flex-1 text-sm text-muted">
           {plan.description}
         </p>
 
-        <div className="mt-2.5 flex items-center gap-2.5">
-          <span className="inline-flex items-center justify-center rounded-full bg-accent px-5 py-2 text-xs font-semibold text-white transition-all group-hover:bg-accent-dim">
-            BOOK NOW
-          </span>
-          <div className="flex items-center gap-1 text-xs">
-            <Star size={12} className="fill-yellow-400 text-yellow-400" />
-            <span className="font-semibold text-foreground">
-              {plan.rating.toFixed(1)}
+        <div className="mt-3 flex items-end justify-between gap-3">
+          <div className="flex items-center gap-2.5">
+            <span className="inline-flex items-center justify-center rounded-full bg-accent px-5 py-2 text-sm font-semibold text-white transition-all group-hover:bg-accent-dim">
+              BOOK NOW
             </span>
-            <span className="text-muted">({plan.reviews})</span>
+            <div className="flex items-center gap-1 text-xs">
+              <Star size={12} className="fill-yellow-400 text-yellow-400" />
+              <span className="font-semibold text-foreground">
+                {plan.rating.toFixed(1)}
+              </span>
+              <span className="text-muted">({plan.reviews})</span>
+            </div>
           </div>
-        </div>
-        <div className="mt-2 flex items-center justify-between text-xs text-muted">
-          <span>{plan.duration}</span>
-          <span className="text-sm font-semibold text-foreground">
-            {plan.price}
-          </span>
+          <div className="text-right">
+            <div className="text-xs text-muted">{plan.duration}</div>
+            <div className="text-base font-semibold text-foreground">
+              {plan.price}
+            </div>
+          </div>
         </div>
       </div>
     </div>
