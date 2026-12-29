@@ -113,7 +113,7 @@ export const pillars = [
     icon: "zap",
     title: "Pro-Level Car Control",
     description:
-      "I've coached players like Flakes, Aris, AirNinja, Musty and many more. We will go all the way up to pro-level if needed.",
+      "I've coached players like **Flakes, Aris, AirNinja, Musty** and many more. We will go all the way up to pro-level if needed.",
   },
   {
     icon: "aperture",
@@ -250,7 +250,7 @@ export const about = {
   journeyVideoId: "j7VAMx2dHZk",
   beliefHeading: "My Core Belief",
   beliefHeadlines: [
-    "Mastery isn't the **absence** of mistakes; it's **comfort** in navigating them.",
+    "Mastery isn't the **absence of mistakes**; it's **comfort in navigating them**.",
     "Mastery requires **simplicity**, so **anyone** can achieve it.",
   ],
   beliefNotes: [

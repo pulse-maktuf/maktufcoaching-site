@@ -27,7 +27,7 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
       }}
       className="group relative flex h-full cursor-pointer flex-col overflow-hidden rounded-xl bg-surface ring-1 ring-white/5 transition-all duration-300 hover:-translate-y-1.5 hover:ring-accent/40 hover:shadow-xl hover:shadow-accent/10"
     >
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-2">
+      <div className="relative aspect-[2/1] w-full overflow-hidden bg-surface-2">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={plan.image}
@@ -38,15 +38,13 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
       </div>
 
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="font-heading line-clamp-2 min-h-[2.75rem] text-base font-semibold leading-snug">
+        <h3 className="font-heading text-base font-semibold leading-snug">
           {plan.title} {plan.emoji}
         </h3>
-        <p className="mt-2 line-clamp-2 min-h-[2.5rem] flex-1 text-sm text-muted">
-          {plan.description}
-        </p>
+        <p className="mt-1 flex-1 text-sm text-muted">{plan.description}</p>
 
-        <div className="mt-4 flex items-center justify-between gap-3">
-          <span className="inline-flex items-center justify-center rounded-full bg-accent px-5 py-2 text-sm font-semibold text-white transition-all group-hover:bg-accent-dim">
+        <div className="mt-3 flex items-center justify-between gap-3">
+          <span className="inline-flex items-center justify-center rounded-full bg-accent px-6 py-2.5 text-sm font-semibold text-white transition-all group-hover:bg-accent-dim">
             BOOK NOW
           </span>
           <div className="flex items-center gap-1 text-sm">
@@ -57,7 +55,7 @@ export default function PricingCard({ plan }: { plan: PricingPlan }) {
             <span className="text-muted">({plan.reviews})</span>
           </div>
         </div>
-        <div className="mt-3 flex items-center justify-between text-sm text-muted">
+        <div className="mt-2.5 flex items-center justify-between text-sm text-muted">
           <span>{plan.duration}</span>
           <span className="text-base font-semibold text-foreground">
             {plan.price}

@@ -9,6 +9,7 @@ import {
   Zap,
 } from "lucide-react";
 import Reveal from "@/components/Reveal";
+import Bold from "@/components/Bold";
 import PricingCard from "@/components/PricingCard";
 import StatCounter from "@/components/StatCounter";
 import TestimonialCarousel from "@/components/TestimonialCarousel";
@@ -167,7 +168,7 @@ export default function Home() {
                       {pillar.title}
                     </h3>
                     <p className="mt-2 text-sm text-muted">
-                      {pillar.description}
+                      <Bold text={pillar.description} boldClassName="font-semibold text-foreground" />
                     </p>
                   </div>
                 </Reveal>

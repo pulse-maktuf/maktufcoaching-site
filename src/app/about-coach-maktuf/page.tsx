@@ -92,7 +92,7 @@ export default function AboutPage() {
           </div>
 
           <Reveal delay={0.3}>
-            <div className="mx-auto mt-10 max-w-xl space-y-1.5 text-sm text-background/60">
+            <div className="mx-auto mt-10 max-w-xl space-y-0.5 text-sm leading-snug text-background/60">
               {about.beliefNotes.map((note) => (
                 <p key={note}>{note}</p>
               ))}

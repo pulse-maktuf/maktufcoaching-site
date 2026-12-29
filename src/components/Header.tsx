@@ -32,7 +32,7 @@ export default function Header() {
           : "bg-background border-b border-transparent"
       }`}
     >
-      <p className="hidden sm:block text-center text-xs tracking-[0.2em] font-semibold text-muted py-2">
+      <p className="bg-white py-1.5 text-center text-[11px] font-semibold tracking-[0.2em] text-background">
         {siteConfig.eyebrow}
       </p>
       <div className="mx-auto max-w-6xl px-6 flex items-center justify-between h-16">
