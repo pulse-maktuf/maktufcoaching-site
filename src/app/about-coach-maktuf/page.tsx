@@ -36,7 +36,7 @@ export default function AboutPage() {
             {about.bioParagraphs.map((p, i) => (
               <Reveal key={i} delay={0.1 + i * 0.08}>
                 <p>
-                  <Bold text={p} />
+                  <Bold text={p} boldClassName="font-semibold text-foreground" />
                 </p>
               </Reveal>
             ))}
@@ -81,10 +81,10 @@ export default function AboutPage() {
             </p>
           </Reveal>
 
-          <div className="mt-6 space-y-8">
+          <div className="mt-8 space-y-10">
             {about.beliefHeadlines.map((headline, i) => (
               <Reveal key={headline} delay={0.1 + i * 0.1}>
-                <p className="font-heading text-2xl font-bold leading-snug sm:text-3xl">
+                <p className="font-heading mx-auto max-w-2xl text-4xl font-bold leading-[1.15] tracking-tight sm:text-5xl">
                   <Bold text={headline} />
                 </p>
               </Reveal>

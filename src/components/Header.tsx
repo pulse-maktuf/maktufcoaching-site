@@ -38,7 +38,7 @@ export default function Header() {
       <div className="mx-auto max-w-6xl px-6 flex items-center justify-between h-16">
         <Link href="/" className="flex items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/logo-wordmark.webp" alt="Coach Maktuf" className="h-9 w-auto" />
+          <img src="/images/logo-wordmark.webp" alt="Coach Maktuf" className="h-11 w-auto" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
