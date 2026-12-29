@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import Bold from "@/components/Bold";
+import MouseGlow from "@/components/MouseGlow";
 import PricingCard from "@/components/PricingCard";
 import StatCounter from "@/components/StatCounter";
 import TestimonialCarousel from "@/components/TestimonialCarousel";
@@ -21,6 +22,8 @@ const pillarIcons = { target: Target, zap: Zap, aperture: Aperture, film: Film }
 export default function Home() {
   return (
     <>
+      {/* Hero + Pricing share a mouse-following glow that fades out partway down */}
+      <MouseGlow>
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(242,59,59,0.12),_transparent_60%)]" />
@@ -105,6 +108,7 @@ export default function Home() {
           ))}
         </div>
       </section>
+      </MouseGlow>
 
       {/* Stats */}
       <section className="border-y border-white/5 bg-surface/40 py-20">
