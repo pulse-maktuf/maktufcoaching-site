@@ -33,6 +33,12 @@ export const navLinks = [
  * Content for the free BakkesMod plugins mini landing page at /plugin.
  */
 export const pluginPromo = {
+  /**
+   * Flip to false once the real installer (with shot packs) is ready and
+   * the download link works — that restores the Download/Install-steps/
+   * bug-report sections without touching anything else.
+   */
+  comingSoon: true,
   eyebrow: "FREE FOR PC",
   heading: "Free Training Plugins",
   emoji: "🚗🔥",
